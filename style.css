@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  padding: 18px 40px;
+}
+
+header .logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+header nav a:hover {
+  color: #7bc043;
+}
+
+/* PREDICTION BADGE */
+.badge {
+  background: #c8e6c9;
+  color: #4caf50;
+  padding: 10px 30px;
+  display: inline-block;
+  margin-top: 30px;
+  border-radius: 30px;
+  font-size: 20px;
+}
+
+/* Upload Box */
+.upload-container {
+  width: 300px;
+  height: 250px;
+  border: 3px solid #ddd;
+  background: #f8f8f8;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 25px auto;
+  position: relative;
+  overflow: hidden; /* IMPORTANT — prevents overflow */
+}
+
+.upload-icon {
+  width: 120px;
+  opacity: 0.6;
+}
+
+.preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* FITS IMAGE PERFECTLY */
+  display: none; /* Hidden until uploaded */
+  border-radius: 12px;
+}
+
+/* Predict Button */
+.predict-btn {
+  background: #7bc043;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  font-size: 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.predict-btn:hover {
+  background: #5ea231;
+}
+
+/* Result */
+#result {
+  font-size: 26px;
+  margin-top: 15px;
+  margin-bottom: 140px;
+}
+
+/* FOOTER */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 18px;
+}

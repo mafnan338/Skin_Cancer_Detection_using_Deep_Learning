@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Skin Cancer Classification</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">SKIN CANCER CLASSIFICATION</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Info</a>
+        <a href="#">Tools</a>
+        <a href="#">Our Solution</a>
+        <a href="#">About Us</a>
+      </nav>
+    </header>
+
+    <!-- PREDICTION TITLE -->
+    <div class="badge">PREDICTION</div>
+
+    <!-- UPLOAD BOX -->
+    <div
+      class="upload-container"
+      onclick="document.getElementById('imageInput').click();"
+    >
+      <img id="uploadIcon" src="upload_icon.png" class="upload-icon" />
+      <p id="uploadText">Click to Upload Skin Lesion Image</p>
+      <img id="previewImg" class="preview" />
+    </div>
+
+    <input
+      type="file"
+      id="imageInput"
+      accept="image/*"
+      style="display: none"
+      onchange="showPreview(event)"
+    />
+
+    <!-- Predict Button -->
+    <button class="predict-btn" onclick="predict()">Predict</button>
+
+    <!-- Result -->
+    <div id="result"></div>
+
+    <!-- FOOTER -->
+    <footer>2025 — Developed by <b>B-21_Batch_ISE_DSATM</b></footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
